@@ -1,0 +1,5 @@
+<li class="news-item">
+  <a href="{{ .RelPermalink }}"><h3>{{ .Title }}</h3></a>
+  <p class="date">{{ .Date.Format "2 Jan, 2006" }}</p>
+  <p>{{ .Summary | plainify | htmlUnescape | truncate 220 }}</p>
+</li>

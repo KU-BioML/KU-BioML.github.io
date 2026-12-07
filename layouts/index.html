@@ -1,0 +1,36 @@
+{{ define "main" }}
+<section class="hero">
+  <h1>{{ .Params.heading | default site.Title }}</h1>
+  <div class="lead">{{ .Content }}</div>
+  {{ with .Params.photo }}
+  <figure>
+    <img src="{{ . | relURL }}" alt="{{ $.Params.photo_caption }}">
+    {{ with $.Params.photo_caption }}<figcaption>{{ . }}</figcaption>{{ end }}
+  </figure>
+  {{ end }}
+  <div class="connect-row"><span>Connect:</span>{{ partial "connect.html" . }}</div>
+</section>
+
+<section class="block">
+  <h2>Explore</h2>
+  <div class="grid explore-grid">
+    {{ range .Params.explore }}
+    <a class="card explore" href="{{ .url | relURL }}">
+      <h3>{{ .title }}</h3>
+      <p>{{ .text }}</p>
+    </a>
+    {{ end }}
+  </div>
+</section>
+
+{{ $news := where site.RegularPages "Section" "news" }}
+{{ with $news }}
+<section class="block">
+  <h2>Recent News</h2>
+  <ul class="news-list">
+    {{ range first site.Params.recent_news .ByDate.Reverse }}{{ partial "news-item.html" . }}{{ end }}
+  </ul>
+  <p><a class="more" href="{{ "news/" | relURL }}">All News {{ partial "icons/arrow-right.html" . }}</a></p>
+</section>
+{{ end }}
+{{ end }}

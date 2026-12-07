@@ -1,9 +1,12 @@
+{{- /* Keyless Google Maps embed: works locally and on GitHub Pages without an API key.
+       Usage: {{< google-maps-location location="DIKU Universitetsparken 1 Copenhagen" height="400" zoom="15" >}} */ -}}
 <div class="shortcode shortcode--google-maps">
 	<iframe
-		src='https://www.google.com/maps/embed/v1/place?key={{ with .Get "key" }}{{ . }}{{ else }}{{ .Site.Params.googlemapsapikey }}{{end}}&q={{ .Get "location" }}{{ with .Get "center" }}&center={{ . }}{{end}}{{ with .Get "zoom" }}&zoom={{ . }}{{end}}{{ with .Get "maptype" }}&maptype={{ . }}{{end}}{{ with .Get "language" }}&language={{ . }}{{end}}{{ with .Get "region" }}&region={{ . }}{{end}}'
-		frameborder="0"
-		scrolling='{{ with .Get "scrolling" }}{{.}}{{else}}no{{end}}'
-		width='{{ with .Get "width" }}{{.}}{{else}}100%{{end}}'
-		height='{{ with .Get "height" }}{{.}}{{else}}300px{{end}}'>
+		title="Map: {{ .Get "location" }}"
+		src="https://www.google.com/maps?q={{ .Get "location" | urlquery }}&z={{ .Get "zoom" | default "15" }}&output=embed"
+		loading="lazy"
+		referrerpolicy="no-referrer-when-downgrade"
+		width="{{ .Get "width" | default "100%" }}"
+		height="{{ .Get "height" | default "300" }}">
 	</iframe>
 </div>

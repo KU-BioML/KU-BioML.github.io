@@ -1,0 +1,5 @@
+<div class="connect">
+  {{ with site.Params.github }}<a href="{{ . }}" title="BioML on GitHub" aria-label="BioML on GitHub">{{ partial "icons/github.html" . }}</a>{{ end }}
+  {{ with site.Params.twitter }}<a href="{{ . }}" title="BioML on X" aria-label="BioML on X">{{ partial "icons/x.html" . }}</a>{{ end }}
+  <a href="{{ "contact/" | relURL }}" title="Contact" aria-label="Contact">{{ partial "icons/mail.html" . }}</a>
+</div>

@@ -1,0 +1,25 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+{{ with .Params.tagline }}<p class="tagline">{{ . }}</p>{{ end }}
+<div class="prose">{{ .Content }}</div>
+{{ range .Pages.GroupByDate "2006" }}
+<h2 class="year">{{ .Key }}</h2>
+<ul class="pub-list">
+  {{ range .Pages }}
+  <li class="pub">
+    {{ $pub := . }}{{ with .Params.image }}<a class="pub-thumb" href="{{ $pub.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ . | relURL }}" alt="" loading="lazy"></a>{{ end }}
+    <div>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p class="authors">{{ partial "authors.html" .Params.authors }}</p>
+      <p class="venue">{{ with .Params.venue }}{{ if not (in . "preprint") }}In {{ end }}<em>{{ . }}</em>{{ end }}</p>
+      {{ with .Params.intro }}<p class="pub-intro">{{ . }}</p>{{ end }}
+      <p class="pub-links">
+        {{ if .Content }}<a href="{{ .RelPermalink }}">Abstract</a>{{ end }}
+        {{ with .Params.link }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer">Paper {{ partial "icons/arrow-right.html" . }}</a>{{ end }}
+      </p>
+    </div>
+  </li>
+  {{ end }}
+</ul>
+{{ end }}
+{{ end }}

@@ -1,0 +1,22 @@
+{{ $p := . }}
+<article class="card person" id="{{ $p.id }}">
+  <div class="avatar">
+    {{ with $p.photo }}<img src="{{ . | relURL }}" alt="{{ $p.name }}" loading="lazy">
+    {{ else }}<span aria-hidden="true">{{ range first 2 (split $p.name " ") }}{{ substr . 0 1 }}{{ end }}</span>{{ end }}
+  </div>
+  <h3>{{ $p.name }}</h3>
+  <p class="role">{{ $p.role | markdownify }}</p>
+  {{ with $p.now }}<p class="now">Now: {{ . | markdownify }}</p>{{ end }}
+  {{ with $p.interests }}<p class="interests">{{ . | markdownify }}</p>{{ end }}
+  {{ with $p.bio }}<details><summary>More</summary><p>{{ . | markdownify }}</p></details>{{ end }}
+  {{ with $p.links }}
+  <div class="links">
+    {{ with .linkedin }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">{{ partial "icons/linkedin.html" . }}</a>{{ end }}
+    {{ with .scholar }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar">{{ partial "icons/googlescholar.html" . }}</a>{{ end }}
+    {{ with .website }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="Website" title="Website">{{ partial "icons/globe.html" . }}</a>{{ end }}
+    {{ with .github }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">{{ partial "icons/github.html" . }}</a>{{ end }}
+    {{ with .x }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="X" title="X">{{ partial "icons/x.html" . }}</a>{{ end }}
+    {{ with .email }}<a href="mailto:{{ . }}" aria-label="Email" title="Email">{{ partial "icons/mail.html" . }}</a>{{ end }}
+  </div>
+  {{ end }}
+</article>

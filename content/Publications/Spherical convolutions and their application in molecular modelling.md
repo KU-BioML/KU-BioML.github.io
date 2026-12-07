@@ -1,19 +1,13 @@
 ---
-date: 2017-12-09
-description: " "
-featured_image: "/images/articles/spherical_convs.png"
-tags: []
 title: "Spherical convolutions and their application in molecular modelling"
-disable_share: true
-omit_header_text : true
+date: 2017-12-09
+authors: "Wouter Boomsma, Jes Frellsen"
+venue: "Advances in Neural Information Processing Systems 30 (NIPS 2017)"
+link: "https://papers.nips.cc/paper/2017/file/1113d7a76ffceca1bb350bfe145467c6-Paper.pdf"
+image: "/images/articles/spherical_convs.png"
+intro: "Two strategies for convolutions on spherical data, applied to learning from the local 3D environments of amino acids in proteins."
 ---
 
-_Advances in Neural Information Processing Systems 30</br>(NIPS 2017)_
-
-#### Wouter Boomsma, Jes Frellsen <!--more-->
-</br>
-
-#### Abstract:
 Convolutional neural networks are increasingly used outside the domain of image
 analysis, in particular in various areas of the natural sciences concerned with
 spatial data. Such networks often work out-of-the box, and in some cases entire
@@ -32,6 +26,3 @@ our spherical convolutions generally outperform standard 3D convolutions in this
 setting. In particular, despite the lack of any domain specific feature-engineering,
 we demonstrate performance comparable to state-of-the-art methods in the field,
 which build on decades of domain-specific knowledge.
-
-
-[Click here for the full article](https://papers.nips.cc/paper/2017/file/1113d7a76ffceca1bb350bfe145467c6-Paper.pdf)

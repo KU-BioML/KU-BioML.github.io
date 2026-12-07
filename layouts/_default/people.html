@@ -1,0 +1,14 @@
+{{ define "main" }}
+<h1>{{ .Title }}</h1>
+<p class="tagline">{{ .Params.tagline }}</p>
+{{ $people := hugo.Data.people }}
+<section class="grid people-grid">
+  {{ range where $people "group" "leader" }}{{ partial "person-card.html" . }}{{ end }}
+  {{ range where $people "group" "current" }}{{ partial "person-card.html" . }}{{ end }}
+</section>
+<h2 class="section-title">Alumni — where are they now</h2>
+<section class="grid people-grid">
+  {{ range where $people "group" "alumni" }}{{ partial "person-card.html" . }}{{ end }}
+</section>
+{{ .Content }}
+{{ end }}

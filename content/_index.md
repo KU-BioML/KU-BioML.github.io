@@ -1,12 +1,25 @@
 ---
 title: "BioML"
-featured_image: '/images/DIKU.jpg'
-description: "Biology and Machine Learning group at the University of Copenhagen"
+heading: "BioML group"
+photo: "/images/group_photo.jpeg"
+photo_caption: "The BioML group at the University of Copenhagen"
+explore:
+  - title: "People"
+    text: "Meet the group members and alumni."
+    url: "/people/"
+  - title: "Publications"
+    text: "Papers from the group."
+    url: "/publications/"
+  - title: "News"
+    text: "Grants, new members and other updates."
+    url: "/news/"
+  - title: "Contact"
+    text: "Find us at DIKU, Universitetsparken 1."
+    url: "/contact/"
 ---
 
-Welcome to the website of the BioML group at the University of Copenhagen. In our group, we aim to solve biological problems using machine learning techniques. We are particularly interested in the relationship between protein sequence, structure and function. Our group is led by [Wouter Boomsma](https://ku-bioml.github.io/people/#wouter) and consists of people with a broad range of interests and expertise. </br> </br>
-Please have a look around on our website! </br>
-Meet our [group members](https://ku-bioml.github.io/people/), check out the latest [news](https://ku-bioml.github.io/news/) and [publications](https://ku-bioml.github.io/publications) and feel free to [contact us](https://ku-bioml.github.io/contact/).
+We are the **Biology and Machine Learning (BioML)** group at the [Department of Computer Science (DIKU)](https://di.ku.dk/english/), [University of Copenhagen](https://www.ku.dk/english/).
 
-![](/images/group_photo.jpeg)
+Our research is at the interface between **biology** and **machine learning**, with a strong focus on models for understanding the relationship between **protein sequence, structure and function**.
 
+Led by [**Wouter Boomsma**](/people/#wouter), the group brings together people with a broad range of interests and expertise.
