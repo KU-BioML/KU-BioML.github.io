@@ -1,0 +1,16 @@
+<header class="wrap site-header">
+  <a class="brand" href="{{ "/" | relURL }}">
+    <img src="{{ site.Params.logo | relURL }}" alt="" width="40" height="39">
+    <span>{{ site.Title }}</span>
+  </a>
+  <nav aria-label="Main">
+    <button id="menu-btn" class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav-items">{{ partial "icons/menu.html" . }}</button>
+    <ul id="nav-items">
+      {{ $cur := . }}
+      {{ range site.Menus.main }}
+      <li><a href="{{ .URL | relURL }}"{{ if hasPrefix $cur.RelPermalink (.URL | relURL) }} class="active" aria-current="page"{{ end }}>{{ .Name }}</a></li>
+      {{ end }}
+      <li><button id="theme-btn" class="icon-btn" title="Toggle light &amp; dark" aria-label="Toggle light and dark theme"><span class="show-light">{{ partial "icons/moon.html" . }}</span><span class="show-dark">{{ partial "icons/sun.html" . }}</span></button></li>
+    </ul>
+  </nav>
+</header>

@@ -1,0 +1,20 @@
+{{- /* Renders an author list, with group members (current and alumni, from data/people.yaml) in bold.
+       An author matches a member when first and last name agree (middle names/initials are ignored),
+       or when the author string equals one of the member's `aliases`. */ -}}
+{{- $keys := slice -}}
+{{- range hugo.Data.people -}}
+  {{- $t := split .name " " -}}
+  {{- $keys = $keys | append (printf "%s|%s" (index $t 0) (index $t (sub (len $t) 1)) | lower) -}}
+  {{- range .aliases }}{{ $keys = $keys | append (lower .) }}{{ end -}}
+{{- end -}}
+{{- $out := slice -}}
+{{- range split . ", " -}}
+  {{- $t := split . " " -}}
+  {{- $k := printf "%s|%s" (index $t 0) (index $t (sub (len $t) 1)) | lower -}}
+  {{- if or (in $keys $k) (in $keys (lower .)) -}}
+    {{- $out = $out | append (printf "<strong>%s</strong>" (htmlEscape .)) -}}
+  {{- else -}}
+    {{- $out = $out | append (htmlEscape .) -}}
+  {{- end -}}
+{{- end -}}
+{{- delimit $out ", " | safeHTML -}}

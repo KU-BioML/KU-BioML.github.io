@@ -1,0 +1,9 @@
+<footer class="wrap site-footer">
+  <ul class="footer-links">
+    {{ range site.Menus.footer }}<li><a href="{{ .URL | relURL }}">{{ .Name }}</a></li>{{ end }}
+  </ul>
+  <div class="footer-row">
+    {{ partial "connect.html" . }}
+    <span class="muted">© {{ now.Year }} BioML group, University of Copenhagen</span>
+  </div>
+</footer>

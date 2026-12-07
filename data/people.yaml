@@ -1,0 +1,260 @@
+# One entry per person. The People page is generated from this file.
+#   group:  leader | current | alumni   (order within a group = order in this file)
+#   photo:  path under static/ (optional; initials are shown when missing)
+#   links:  linkedin, scholar, website, github, x, email   (all optional)
+#   now:    alumni only, current position (optional)
+#   aliases: other spellings used on papers, so the Publications page can bold the name (optional)
+
+- id: wouter
+  name: Wouter Boomsma
+  role: Professor, group leader
+  group: leader
+  photo: /images/Wouter.png
+  interests: Development of machine learning techniques for solving fundamental challenges in biology.
+  bio: >-
+    Currently, the strongest focus in my group is on models for understanding the relationship between
+    protein sequence, structure and function. This includes representation learning of protein sequence
+    and structure, prediction of 3D structure, and systematic optimization of proteins for specific traits.
+    Our methods have applications in diverse areas, both in industry (protein engineering), basic biology
+    (how do mutations affect protein interaction networks) and health (understanding the role of mutations
+    in human disease).
+  links:
+    linkedin: https://www.linkedin.com/in/wouter-boomsma-80b1376/
+    scholar: https://scholar.google.dk/citations?user=EwqU_jsAAAAJ&hl=en
+    website: https://researchprofiles.ku.dk/en/persons/wouter-boomsma/
+    github: https://github.com/wouterboomsma
+    x: https://twitter.com/WouterBoomsmaDK
+    email: wb@di.ku.dk
+
+- id: frederikke
+  name: Frederikke Isa Marin
+  role: Postdoc
+  group: current
+  photo: /images/Frederikke.png
+  interests: Modelling DNA and protein sequences using machine learning. Deep latent variable models and representation learning.
+  bio: >-
+    Although I have mainly worked with proteins my PhD project (in collaboration with
+    [Novozymes](https://www.novozymes.com/en)) will focus on deciphering the genetic code to predict what
+    regions of DNA becomes a protein products. The work will also explore how to generalize across very
+    diverse genomic sequences that are only distantly evolutionarily related and provide meaningful
+    representations of these relationships.
+  links:
+    linkedin: https://www.linkedin.com/in/frederikke-isa-marin-08640413b
+    scholar: https://scholar.google.com/citations?user=vFT4AAEAAAAJ
+    website: https://researchprofiles.ku.dk/en/persons/frederikke-isa-marin/
+    github: https://github.com/frederikkemarin
+    x: https://twitter.com/FIMarin42
+    email: f.marin@di.ku.dk
+
+- id: mads
+  name: Mads Herbert Kerrn
+  role: Postdoc
+  group: current
+  photo: /images/Mads.png
+  interests: Machine learning for protein engineering, Gaussian processes, Bayesian optimization.
+  links:
+    linkedin: https://dk.linkedin.com/in/mads-kerrn-627093103
+    scholar: https://scholar.google.com/citations?user=R2MFVjYAAAAJ
+    website: https://researchprofiles.ku.dk/en/persons/mads-herbert-kerrn/
+
+- id: han
+  name: Han Tang
+  role: PhD student
+  group: current
+  photo: /images/Han.jpg
+  interests: Research at the intersection of machine learning, chemistry, and the life sciences.
+  links:
+    linkedin: https://www.linkedin.com/in/hantang1995
+    scholar: https://scholar.google.com/citations?user=clAR5L8AAAAJ
+    website: https://HirahTang.github.io/
+    github: https://github.com/HirahTang
+    x: https://twitter.com/HirahTang_
+
+- id: marcus
+  name: Marcus Dreisler
+  role: PhD student
+  group: current
+  photo: /images/Marcus.jpg
+  links:
+    linkedin: https://www.linkedin.com/in/mwdreisler/
+    website: https://researchprofiles.ku.dk/en/persons/marcus-winther-dreisler/
+
+- id: julie
+  name: Julie Maria Johansen
+  role: PhD student
+  group: current
+  photo: /images/Julie.jpg
+  links:
+    linkedin: https://www.linkedin.com/in/julie-maria-johansen-34082021a/
+
+- id: gabriel
+  name: Gabriel Sainz
+  aliases: [Gabriel Sainz Vázquez, Gabriel Sainz Vazquez]
+  role: PhD student
+  group: current
+  photo: /images/Gabriel.jpg
+  links:
+    linkedin: https://www.linkedin.com/in/gabriel-sainz-v%C3%A1zquez-97a8971b9/
+    website: https://researchprofiles.ku.dk/en/persons/gabriel-sainz-vazquez/
+
+- id: joseph
+  name: Joseph Margaryan
+  role: PhD student
+  group: current
+  photo: /images/Joseph.jpg
+  links:
+    linkedin: https://www.linkedin.com/in/joseph-margaryan-256961222/
+
+- id: riddhish
+  name: Riddhish Thakare
+  role: PhD student
+  group: current
+  photo: /images/Riddhish.jpg
+  links:
+    linkedin: https://www.linkedin.com/in/riddhish-thakare/
+    website: https://researchprofiles.ku.dk/en/persons/riddhish-harshal-thakare/
+    github: https://github.com/riddhisht
+
+- id: marloes
+  name: Marloes Arts
+  role: Former PhD student
+  group: alumni
+  now: Member of Technical Staff at CuspAI, Amsterdam
+  photo: /images/Marloes.png
+  interests: Protein structure and probabilistic models.
+  bio: >-
+    My main goal in research is to use Machine Learning to gain new insights into biological problems in
+    general and protein structure in particular. In my current project, we predict 3D protein structure
+    along with the uncertainty over all pairwise distances between atoms.
+  links:
+    linkedin: https://www.linkedin.com/in/marloes-arts
+    scholar: https://scholar.google.com/citations?user=iq2Gx4IAAAAJ
+    github: https://github.com/mearts
+    x: https://twitter.com/ArtsMarloes
+
+- id: sebastian
+  name: Sebastián García López
+  role: Former PhD student
+  group: alumni
+  now: AI Research Scientist at AstraZeneca, Barcelona
+  photo: /images/Sebastian.png
+  interests: Protein sequence-to-structure relationship, deep probabilistic modelling for protein representation.
+  links:
+    linkedin: https://www.linkedin.com/in/sebastian-garcia-lopez-677680125/
+
+- id: richard
+  name: Richard Michael
+  role: Former PhD student
+  group: alumni
+  now: Postdoc at Novonesis and DTU
+  photo: /images/Richard1.png
+  interests: Probabilistic/Bayesian machine learning, probabilistic modeling.
+  bio: >-
+    In research, my main motivation is gaining an in depth understanding and finding solutions for
+    bioinformatics questions. I'm interested in finding models with insightful analytical properties and
+    degrees of uncertainties. My current project is about predictive modeling using Gaussian Processes on
+    Protein Variants for stability and protein mutations under stress.
+  links:
+    linkedin: https://www.linkedin.com/in/rimichael/
+    scholar: https://scholar.google.com/citations?user=-U772ZIAAAAJ
+    github: https://github.com/RMichae1
+
+- id: peter
+  name: Peter Mørch Groth
+  role: Former PhD student
+  group: alumni
+  photo: /images/Peter.jpg
+  now: Machine Learning Scientist at Profluent
+  links:
+    linkedin: https://www.linkedin.com/in/peter-moerch-groth
+    scholar: https://scholar.google.com/citations?user=UO0Z4PIAAAAJ
+    github: https://github.com/petergroth
+
+- id: laurits
+  name: Laurits Fredsgaard Larsen
+  role: Former student
+  group: alumni
+  now: Postdoc at DTU
+  photo: /images/laurits.png
+  bio: >-
+    My focus during the my master's degree in Molecular Biomedicine was on designing and producing
+    proteins for making modular virus like particle vaccines. I am now particularly interesting in using
+    deep learning and generative models to guide intelligent protein design.
+  links:
+    linkedin: https://www.linkedin.com/in/lauritsfredsgaard/
+    scholar: https://scholar.google.com/citations?user=HjUEfBUAAAAJ
+    website: https://laurits.me/
+    github: https://github.com/lauritsf
+
+- id: miguel
+  name: Miguel González-Duque
+  role: Former research engineer
+  group: alumni
+  now: Technical founding member at a stealth startup
+  photo: /images/miguel.png
+  interests: Optimization, deep generative models and differential geometry.
+  bio: >-
+    I have experience combining black-box optimization and deep generative models. This has applications
+    to optimizing discrete sequences that appear in bioinformatics (e.g. small molecules, or proteins).
+  links:
+    linkedin: https://www.linkedin.com/in/miguelgondu/
+    scholar: https://scholar.google.com/citations?user=eje0FAYAAAAJ
+    website: https://www.miguelgondu.com/about/
+    github: https://github.com/miguelgondu
+
+- id: simon
+  name: Simon Bartels
+  role: Former postdoc
+  group: alumni
+  now: Machine Learning Engineer at Component AI
+  photo: /images/Simon.png
+  interests: Gaussian process inference and optimization of protein functions.
+  bio: >-
+    On the practical side, I want to improve the protein design workflow. With Bayesian optimization, I
+    hope to reduce the number of expensive and time consuming wetlab experiments. Using results from
+    preceding experiments, unlabelled data from related tasks and simulations, should allow to make
+    informed choices about which protein modifications are worthwhile to explore. On the theoretical side,
+    I am pursuing the question: how much of this data is necessary to obtain a decent (Gaussian process)
+    model. Importantly, I want an answer for the dataset at hand and NOT for all datasets. For solving
+    this problem, I am interested in optimal stopping and probably-approximately-correct bounds.
+  links:
+    linkedin: https://www.linkedin.com/in/simon-bartels-095862259/
+    scholar: https://scholar.google.com/citations?user=dB1JBXUAAAAJ
+    website: https://simonbartels.github.io/
+    github: https://github.com/SimonBartels
+
+- id: maher
+  name: Maher Kassem
+  role: Former postdoc
+  group: alumni
+  photo: /images/Maher.png
+  interests: Previously protein structure & protein stability. Currently ML and software development, digital products.
+  links:
+    scholar: https://scholar.google.com/citations?user=-r6Ur-YAAAAJ
+    x: https://twitter.com/MaherKassem90
+    email: mahermkassem@gmail.com
+
+- id: tone
+  name: Tone Bengtsen
+  role: Former postdoc, shared between KU & [Novozymes](https://www.novozymes.com/en)
+  now: AI Transformation Lead at Lundbeck
+  group: alumni
+  photo: /images/Tone.png
+  interests: Protein design and how to incorporate protein dynamics into machine learning models.
+  links:
+    linkedin: https://www.linkedin.com/in/tone-bengtsen
+    scholar: https://scholar.google.com/citations?user=S1AVIiUAAAAJ
+    github: https://github.com/tbengtsen
+    x: https://twitter.com/BengtsenTone
+    email: tone.bengtsen@di.ku.dk
+
+- id: jacob
+  name: Jacob Kæstel-Hansen
+  role: Former master student
+  group: alumni
+  now: Machine Learning Scientist at Lila Sciences
+  photo: /images/Jacob.png
+  interests: Mapping mutational effects on proteins using machine learning.
+  links:
+    linkedin: https://dk.linkedin.com/in/jacob-k%C3%A6stel-hansen-502008115
+    scholar: https://scholar.google.com/citations?user=og-0z0wAAAAJ

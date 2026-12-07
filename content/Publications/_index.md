@@ -1,5 +1,4 @@
 ---
 title: "Publications"
-description: " "
-featured_image: './images/hexagons2.png'
+tagline: "Selected publications from the BioML group"
 ---

@@ -1,13 +1,12 @@
 title = "BioML"
 baseURL = "https://ku-bioml.github.io"
-languageCode = "en-us"
-theme = ["ananke"]
-
-DefaultContentLanguage = "en"
-SectionPagesMenu = "main"
-Paginate = 6 # this is set low for demonstrating with dummy content. Set to a higher number
-googleAnalytics = ""
+locale = "en-US"
+defaultContentLanguage = "en"
 enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+
+[pagination]
+  pagerSize = 20
 
 [sitemap]
   changefreq = "monthly"
@@ -15,24 +14,41 @@ enableRobotsTXT = true
   filename = "sitemap.xml"
 
 [params]
-  favicon = ""
-  site_logo = "/images/logo2.png"
   description = "Biology and Machine Learning group at the University of Copenhagen."
-  facebook = ""
+  logo = "/images/logo-mark.png"
   twitter = "https://twitter.com/KU_BioML"
-  instagram = ""
-  youtube = ""
-  github = ""
-  gitlab = ""
-  linkedin = ""
-  mastodon = ""
-  slack = ""
-  stackoverflow = ""
-  rss = ""
-  # choose a background color from any on this page: http://tachyons.io/docs/themes/skins/ and preface it with "bg-"
-  background_color_class = "bg-dark-green"
-  featured_image = "/images/DIKU.jpg"
-  recent_posts_number = 2
+  github = "https://github.com/KU-BioML"
+  recent_news = 5
+
+[[menu.main]]
+  name = "People"
+  url = "/people/"
+  weight = 1
+[[menu.main]]
+  name = "Publications"
+  url = "/publications/"
+  weight = 2
+[[menu.main]]
+  name = "News"
+  url = "/news/"
+  weight = 3
+[[menu.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 4
+
+[[menu.footer]]
+  name = "University of Copenhagen"
+  url = "https://www.ku.dk/english/"
+  weight = 1
+[[menu.footer]]
+  name = "Department of Computer Science (DIKU)"
+  url = "https://di.ku.dk/english/"
+  weight = 2
+[[menu.footer]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 3
 
 [markup.goldmark.renderer]
   unsafe = true

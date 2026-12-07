@@ -1,0 +1,13 @@
+{{ define "main" }}
+<article class="pub-single">
+  <p class="crumb"><a href="{{ "publications/" | relURL }}">Publications</a> »</p>
+  <h1>{{ .Title }}</h1>
+  <p class="authors">{{ partial "authors.html" .Params.authors }}</p>
+  <p class="venue">{{ with .Params.venue }}{{ if not (in . "preprint") }}In {{ end }}<em>{{ . }}</em> · {{ end }}{{ .Date.Format "2006" }}</p>
+  {{ with .Params.intro }}<p class="pub-lead">{{ . }}</p>{{ end }}
+  {{ with .Params.image }}<img class="pub-figure" src="{{ . | relURL }}" alt="">{{ end }}
+  {{ with .Content }}<h2>Abstract</h2>
+  <div class="prose">{{ . }}</div>{{ end }}
+  {{ with .Params.link }}<p><a class="button" href="{{ . }}" target="_blank" rel="noopener noreferrer">Read the full article {{ partial "icons/arrow-right.html" . }}</a></p>{{ end }}
+</article>
+{{ end }}
