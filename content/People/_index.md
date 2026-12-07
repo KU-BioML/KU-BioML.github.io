@@ -28,17 +28,77 @@ Development of Machine Learning techniques for solving fundamental challenges in
 
 ## Current group members
 
-</br> | | | | |
-:-:|:-:|:-:|:-:|:-:|
-| ![](/social/filler.png) |![](/social/filler.png) |[![](/social/website.png)](https://simonbartels.github.io/)  | ![](/social/filler.png) | ![](/social/filler.png) |
+<h4 id="frederikke"></h4>
+
+![](/images/Frederikke.png) <br />
+#### Frederikke Isa Marin<br><span style="font-weight:normal">(postdoc)</span>
+<details>
+<summary><strong><em>Main interests (click to expand):</em></strong> <br />
+Modelling DNA and protein sequences using machine learning. </br>
+Deep latent variable models and representation learning. </br>
+</summary>
+<br />
+Although I have mainly worked with proteins my PhD project (in collaboration with <a href="https://www.novozymes.com/en">Novozymes</a>) will focus on deciphering the genetic code to predict what regions of DNA becomes a protein products. The work will also explore how to generalize across very diverse genomic sequences that are only distantly evolutionarily related and provide meaningful representations of these relationships.
+</details>
+
+</br> | | | | | |
+:-:|:-:|:-:|:-:|:-:|:-:|
+| ![](/social/half_filler.png) |[![](/social/twitter.png)](https://twitter.com/FIMarin42) | [![](/social/email.png)](mailto:f.marin@di.ku.dk) |[![](/social/github.png)](https://github.com/frederikkemarin)  | [![](/social/linkedin.png)](https://www.linkedin.com/in/frederikke-isa-marin-08640413b) | ![](/social/half_filler.png) |
 
 <br /><br />
 
+<h4 id="mads"></h4>
+
+![](/images/Mads.png) <br />
+#### Mads Herbert Kerrn<br><span style="font-weight:normal">(postdoc)</span>
+<strong><em>Main interests:</em></strong> <br />
+Machine learning for protein engineering,</br>
+Gaussian processes, Bayesian optimization.
+
+<br /><br />
+
+<h4 id="han"></h4>
+
+#### Han Tang<br><span style="font-weight:normal">(PhD student)</span>
+
+<br /><br />
+
+<h4 id="marcus"></h4>
+
+#### Marcus Dreisler<br><span style="font-weight:normal">(PhD student)</span>
+
+<br /><br />
+
+<h4 id="julie"></h4>
+
+#### Julie Maria Johansen<br><span style="font-weight:normal">(PhD student)</span>
+
+<br /><br />
+
+<h4 id="gabriel"></h4>
+
+#### Gabriel Sainz<br><span style="font-weight:normal">(PhD student)</span>
+
+<br /><br />
+
+<h4 id="joseph"></h4>
+
+#### Joseph Margaryan<br><span style="font-weight:normal">(PhD student)</span>
+
+<br /><br />
+
+<h4 id="riddhish"></h4>
+
+#### Riddhish Thakare<br><span style="font-weight:normal">(PhD student)</span>
+
+<br /><br />
+
+# Alumni
 
 <h4 id="marloes"></h4>
 
 ![](/images/Marloes.png)
-#### Marloes Arts <br><span style="font-weight:normal">(PhD student)</span>
+#### Marloes Arts <br><span style="font-weight:normal">(previously PhD student)</span>
 <details>
 <summary> <strong><em>Main interests (click to expand):</em></strong> <br />
 Protein structure and probabilistic models. <br />
@@ -56,7 +116,7 @@ My main goal in research is to use Machine Learning to gain new insights into bi
 <h4 id="sebastian"></h4>
 
 ![](/images/Sebastian.png) <br />
-#### Sebastián García López<br><span style="font-weight:normal">(PhD student)</span>
+#### Sebastián García López<br><span style="font-weight:normal">(previously PhD student)</span>
 <strong><em>Main interest:</em></strong> <br />
 Protein sequence-to-structure relationship,</br>
 deep probabilistic modelling for protein representation.
@@ -67,29 +127,10 @@ deep probabilistic modelling for protein representation.
 
 <br /><br />
 
-<h4 id="frederikke"></h4>
-
-![](/images/Frederikke.png) <br />
-#### Frederikke Isa Marin<br><span style="font-weight:normal">(industrial PhD student, shared between KU & <a href="https://www.novozymes.com/en">Novozymes</a>)</span>
-<details>
-<summary><strong><em>Main interests (click to expand):</em></strong> <br />
-Modelling DNA and protein sequences using machine learning. </br>
-Deep latent variable models and representation learning. </br>
-</summary>
-<br />
-Although I have mainly worked with proteins my PhD project (in collaboration with <a href="https://www.novozymes.com/en">Novozymes</a>) will focus on deciphering the genetic code to predict what regions of DNA becomes a protein products. The work will also explore how to generalize across very diverse genomic sequences that are only distantly evolutionarily related and provide meaningful representations of these relationships.
-</details>
-
-</br> | | | | | |
-:-:|:-:|:-:|:-:|:-:|:-:|
-| ![](/social/half_filler.png) |[![](/social/twitter.png)](https://twitter.com/FIMarin42) | [![](/social/email.png)](mailto:f.marin@di.ku.dk) |[![](/social/github.png)](https://github.com/frederikkemarin)  | [![](/social/linkedin.png)](https://www.linkedin.com/in/frederikke-isa-marin-08640413b) | ![](/social/half_filler.png) |
-
-<br /><br />
-
 <h4 id="richard"></h4>
 
 ![](/images/Richard1.png) <br />
-#### Richard Michael<br><span style="font-weight:normal">(PhD student)</span>
+#### Richard Michael<br><span style="font-weight:normal">(previously PhD student)</span>
 <details>
 <summary> <strong><em>Main interests (click to expand):</em></strong> <br />
 Probabilistic/Bayesian Machine Learning,<br />Probabilistic Modeling. <br />
@@ -107,7 +148,7 @@ In research, my main motivation is gaining an in depth understanding and finding
 <h4 id="laurits"></h4>
 
 ![](/images/laurits.png) <br />
-#### Laurits Fredsgaard Larsen<br><span style="font-weight:normal">(student)</span>
+#### Laurits Fredsgaard Larsen<br><span style="font-weight:normal">(previously student)</span>
 <details>
 <summary> <strong><em>Main interests (click to expand):</em></strong> <br />
 </summary>
@@ -129,7 +170,7 @@ to guide intelligent protein design.
 <h4 id="miguel"></h4>
 
 ![](/images/miguel.png)
-#### Miguel González-Duque <br><span style="font-weight:normal">(Research Engineer)</span>
+#### Miguel González-Duque <br><span style="font-weight:normal">(previously research engineer)</span>
 <details>
 <summary> <strong><em>Main interests (click to expand):</em></strong> <br />
 Optimization, Deep Generative Models and Differential Geometry. <br />
@@ -143,7 +184,6 @@ I have experience combining black-box optimization and deep generative models. T
 | ![](/social/filler.png) |[![](/social/github.png)](https://github.com/miguelgondu) |[![](/social/website.png)](https://miguelgondu.com/about) | [![](/social/linkedin.png)](https://www.linkedin.com/in/miguelgondu/) | ![](/social/filler.png) |
 <br /><br />
 
-# Alumni
 
 <h4 id="simon"></h4>
 
@@ -160,6 +200,13 @@ On the theoretical side, I am pursuing the question: how much of this data is ne
 Importantly, I want an answer for the dataset at hand and NOT for all datasets.</br>
 For solving this problem, I am interested in optimal stopping and probably-approximately-correct bounds.
 </details>
+
+</br> | | | | |
+:-:|:-:|:-:|:-:|:-:|
+| ![](/social/filler.png) |![](/social/filler.png) |[![](/social/website.png)](https://simonbartels.github.io/)  | ![](/social/filler.png) | ![](/social/filler.png) |
+
+<br /><br />
+
 
 <h4 id="maher"></h4>
 
@@ -196,5 +243,11 @@ Mapping mutational effects on proteins using machine learning.
 </br> | | | | | |
 :-:|:-:|:-:|:-:|:-:|:-:|
 | ![](/social/half_filler.png) |![](/social/filler.png) | [![](/social/email.png)](mailto:bzx569@alumni.ku.dk) |[![](/social/linkedin.png)](https://dk.linkedin.com/in/jacob-k%C3%A6stel-hansen-502008115)  | ![](/social/filler.png) | ![](/social/half_filler.png) |
+
+<br /><br />
+
+<h4 id="peter"></h4>
+
+#### Peter Mørch Groth<br><span style="font-weight:normal">(previously PhD student)</span>
 
 <br /><br />
