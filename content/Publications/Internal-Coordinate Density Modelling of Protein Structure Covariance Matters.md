@@ -1,8 +1,8 @@
 ---
 title: "Internal-Coordinate Density Modelling of Protein Structure: Covariance Matters"
-date: 2024-05-07
+date: 2024-01-30
 authors: "Marloes Arts, Jes Frellsen, Wouter Boomsma"
-venue: "ICLR 2024"
+venue: "Transactions on Machine Learning Research (TMLR)"
 link: "https://arxiv.org/abs/2302.13711"
 intro: "A strategy for modelling distributions of protein structures in internal coordinates that handles the covariance between degrees of freedom, so that both local and global structure are respected."
 image: "/images/articles/internal_coordinate.jpg"
