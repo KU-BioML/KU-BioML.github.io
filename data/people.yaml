@@ -227,9 +227,11 @@
   name: Maher Kassem
   role: Former postdoc
   group: alumni
+  now: Senior Data Engineer at Maersk
   photo: /images/Maher.png
-  interests: Previously protein structure & protein stability. Currently ML and software development, digital products.
+  interests: Protein structure & protein stability.
   links:
+    linkedin: https://www.linkedin.com/in/maher-kassem-848061b1/
     scholar: https://scholar.google.com/citations?user=-r6Ur-YAAAAJ
     x: https://twitter.com/MaherKassem90
     email: mahermkassem@gmail.com
