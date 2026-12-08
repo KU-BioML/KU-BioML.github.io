@@ -1,0 +1,9 @@
+{{/* One profile page per person in data/people.yaml, at /people/<id>/ */}}
+{{ range hugo.Data.people }}
+  {{ $.AddPage (dict
+      "path" .id
+      "title" .name
+      "kind" "page"
+      "params" (dict "person" .id)
+  ) }}
+{{ end }}
