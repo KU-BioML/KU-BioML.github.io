@@ -1,0 +1,58 @@
+{{ define "main" }}
+{{ $p := index (where hugo.Data.people "id" .Params.person) 0 }}
+{{ $t := split $p.name " " }}
+{{ $keys := slice (printf "%s|%s" (index $t 0) (index $t (sub (len $t) 1)) | lower) }}
+{{ range $p.aliases }}{{ $keys = $keys | append (lower .) }}{{ end }}
+<article class="profile">
+  <p class="crumb"><a href="{{ "people/" | relURL }}">People</a> »</p>
+  <header class="profile-head">
+    <div class="avatar">
+      {{ with $p.photo }}<img src="{{ . | relURL }}" alt="{{ $p.name }}">
+      {{ else }}<span aria-hidden="true">{{ range first 2 $t }}{{ substr . 0 1 }}{{ end }}</span>{{ end }}
+    </div>
+    <div>
+      <h1>{{ $p.name }}</h1>
+      <p class="role">{{ $p.role | markdownify }}</p>
+      {{ with $p.now }}<p class="now">Now: {{ . | markdownify }}</p>{{ end }}
+      {{ with $p.links }}
+      <ul class="profile-links">
+        {{ with .email }}<li><a href="mailto:{{ . }}">{{ partial "icons/mail.html" . }} {{ . }}</a></li>{{ end }}
+        {{ with .linkedin }}<li><a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icons/linkedin.html" . }} LinkedIn</a></li>{{ end }}
+        {{ with .scholar }}<li><a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icons/googlescholar.html" . }} Google Scholar</a></li>{{ end }}
+        {{ with .website }}<li><a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icons/globe.html" . }} Website</a></li>{{ end }}
+        {{ with .github }}<li><a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icons/github.html" . }} GitHub</a></li>{{ end }}
+        {{ with .x }}<li><a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ partial "icons/x.html" . }} X</a></li>{{ end }}
+      </ul>
+      {{ end }}
+    </div>
+  </header>
+
+  {{ with $p.interests }}<h2>Research interests</h2>
+  <p>{{ . | markdownify }}</p>{{ end }}
+  {{ with $p.bio }}<h2>About</h2>
+  <div class="prose"><p>{{ . | markdownify }}</p></div>{{ end }}
+
+  {{ $pubs := slice }}
+  {{ range (where site.RegularPages "Section" "publications").ByDate.Reverse }}
+    {{ $hit := false }}
+    {{ range split .Params.authors ", " }}
+      {{ $a := split . " " }}
+      {{ $k := printf "%s|%s" (index $a 0) (index $a (sub (len $a) 1)) | lower }}
+      {{ if or (in $keys $k) (in $keys (lower .)) }}{{ $hit = true }}{{ end }}
+    {{ end }}
+    {{ if $hit }}{{ $pubs = $pubs | append . }}{{ end }}
+  {{ end }}
+  {{ with $pubs }}
+  <h2>Publications with the group</h2>
+  <ul class="profile-pubs">
+    {{ range . }}
+    <li>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      <p class="authors">{{ partial "authors.html" .Params.authors }}</p>
+      <p class="venue">{{ with .Params.venue }}<em>{{ . }}</em> · {{ end }}{{ .Date.Format "2006" }}</p>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</article>
+{{ end }}
