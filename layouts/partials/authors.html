@@ -1,18 +1,20 @@
-{{- /* Renders an author list, with group members (current and alumni, from data/people.yaml) in bold.
+{{- /* Renders an author list, with group members (current and alumni, from data/people.yaml) in bold and linked to their profile page.
        An author matches a member when first and last name agree (middle names/initials are ignored),
        or when the author string equals one of the member's `aliases`. */ -}}
-{{- $keys := slice -}}
+{{- $keys := dict -}}
 {{- range hugo.Data.people -}}
   {{- $t := split .name " " -}}
-  {{- $keys = $keys | append (printf "%s|%s" (index $t 0) (index $t (sub (len $t) 1)) | lower) -}}
-  {{- range .aliases }}{{ $keys = $keys | append (lower .) }}{{ end -}}
+  {{- $id := .id -}}
+  {{- $keys = merge $keys (dict (printf "%s|%s" (index $t 0) (index $t (sub (len $t) 1)) | lower) $id) -}}
+  {{- range .aliases }}{{ $keys = merge $keys (dict (lower .) $id) }}{{ end -}}
 {{- end -}}
 {{- $out := slice -}}
 {{- range split . ", " -}}
   {{- $t := split . " " -}}
   {{- $k := printf "%s|%s" (index $t 0) (index $t (sub (len $t) 1)) | lower -}}
-  {{- if or (in $keys $k) (in $keys (lower .)) -}}
-    {{- $out = $out | append (printf "<strong>%s</strong>" (htmlEscape .)) -}}
+  {{- $id := or (index $keys $k) (index $keys (lower .)) -}}
+  {{- if $id -}}
+    {{- $out = $out | append (printf `<a class="member" href="%s"><strong>%s</strong></a>` (printf "people/%s/" $id | relURL) (htmlEscape .)) -}}
   {{- else -}}
     {{- $out = $out | append (htmlEscape .) -}}
   {{- end -}}

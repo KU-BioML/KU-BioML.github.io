@@ -1,14 +1,15 @@
 {{ $p := . }}
 <article class="card person" id="{{ $p.id }}">
-  <div class="avatar">
+  {{ $url := printf "people/%s/" $p.id | relURL }}
+  <a class="avatar" href="{{ $url }}" aria-label="{{ $p.name }}: profile" tabindex="-1">
     {{ with $p.photo }}<img src="{{ . | relURL }}" alt="{{ $p.name }}" loading="lazy">
     {{ else }}<span aria-hidden="true">{{ range first 2 (split $p.name " ") }}{{ substr . 0 1 }}{{ end }}</span>{{ end }}
-  </div>
-  <h3>{{ $p.name }}</h3>
+  </a>
+  <h3><a href="{{ $url }}">{{ $p.name }}</a></h3>
   <p class="role">{{ $p.role | markdownify }}</p>
   {{ with $p.now }}<p class="now">Now: {{ . | markdownify }}</p>{{ end }}
   {{ with $p.interests }}<p class="interests">{{ . | markdownify }}</p>{{ end }}
-  {{ with $p.bio }}<details><summary>More</summary><p>{{ . | markdownify }}</p></details>{{ end }}
+  <p class="more-link"><a href="{{ $url }}">View profile {{ partial "icons/arrow-right.html" . }}</a></p>
   {{ with $p.links }}
   <div class="links">
     {{ with .linkedin }}<a href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">{{ partial "icons/linkedin.html" . }}</a>{{ end }}
