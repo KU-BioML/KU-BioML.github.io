@@ -81,11 +81,18 @@
 
 - id: julie
   name: Julie Maria Johansen
-  role: PhD student
+  role: PhD student, shared between KU & [Gubra](https://www.gubra.dk/)
   group: current
   photo: /images/Julie.jpg
+  interests: Machine learning for peptide design and optimization.
+  bio: >-
+    My research focuses on how machine learning can help address challenges in drug discovery. While my
+    industrial PhD in collaboration with Gubra primarily revolves around therapeutic peptide design and
+    optimization, my broader interests lie in modeling protein–protein interactions using sequence and
+    structural representations and developing data-driven methods to guide protein design.
   links:
     linkedin: https://www.linkedin.com/in/julie-maria-johansen-34082021a/
+    email: jujo@di.ku.dk
 
 - id: gabriel
   name: Gabriel Sainz
