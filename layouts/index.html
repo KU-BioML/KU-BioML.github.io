@@ -30,7 +30,7 @@
   <ul class="news-list">
     {{ range first site.Params.recent_news .ByDate.Reverse }}{{ partial "news-item.html" . }}{{ end }}
   </ul>
-  <p><a class="more" href="{{ "news/" | relURL }}">All News {{ partial "icons/arrow-right.html" . }}</a></p>
+  {{ with site.GetPage "/news" }}{{ if .RelPermalink }}<p><a class="more" href="{{ .RelPermalink }}">All News {{ partial "icons/arrow-right.html" . }}</a></p>{{ end }}{{ end }}
 </section>
 {{ end }}
 {{ end }}

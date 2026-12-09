@@ -16,7 +16,7 @@ disableKinds = ["taxonomy", "term"]
 [params]
   description = "Biology and Machine Learning group at the University of Copenhagen."
   logo = "/images/logo-mark.png"
-  twitter = "https://twitter.com/KU_BioML"
+  # twitter = "https://twitter.com/KU_BioML"   # account no longer active; uncomment to show the icon again
   github = "https://github.com/KU-BioML"
   recent_news = 5
 
@@ -28,10 +28,12 @@ disableKinds = ["taxonomy", "term"]
   name = "Publications"
   url = "/publications/"
   weight = 2
-[[menu.main]]
-  name = "News"
-  url = "/news/"
-  weight = 3
+# News is hidden for now. To bring it back: uncomment this menu entry, the "News" card in
+# content/_index.md, and remove the `cascade` block in content/News/_index.md.
+# [[menu.main]]
+#   name = "News"
+#   url = "/news/"
+#   weight = 3
 [[menu.main]]
   name = "Contact"
   url = "/contact/"

@@ -101,9 +101,15 @@
   role: PhD student
   group: current
   photo: /images/Gabriel.jpg
+  interests: Probabilistic machine learning, Bayesian optimization, generative modeling, and statistical sampling methods.
+  bio: >-
+    My research focuses on the interplay between probabilistic modeling, generative models, and optimization.
+    I am particularly interested in developing principled and sample-efficient methods for exploring and
+    optimizing complex, structured spaces, with applications to scientific discovery and experimental design.
   links:
     linkedin: https://www.linkedin.com/in/gabriel-sainz-v%C3%A1zquez-97a8971b9/
     website: https://researchprofiles.ku.dk/en/persons/gabriel-sainz-vazquez/
+    email: gabriel.vazquez@di.ku.dk
 
 - id: joseph
   name: Joseph Margaryan

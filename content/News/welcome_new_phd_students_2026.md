@@ -1,4 +1,8 @@
 ---
+# Shown under "Recent News" on the home page (overrides the hide rule in _index.md).
+build:
+  render: always
+  list: always
 title: "Three new PhD students: Gabriel, Joseph and Riddhish"
 date: 2026-12-07
 ---
