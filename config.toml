@@ -16,7 +16,7 @@ disableKinds = ["taxonomy", "term"]
 [params]
   description = "Biology and Machine Learning group at the University of Copenhagen."
   logo = "/images/logo-mark.png"
-  twitter = "https://twitter.com/KU_BioML"
+  # twitter = "https://twitter.com/KU_BioML"   # account no longer active; uncomment to show the icon again
   github = "https://github.com/KU-BioML"
   recent_news = 5
 

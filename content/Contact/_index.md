@@ -13,8 +13,6 @@ Universitetsparken 1 </br>
 (See [People](/people/) for email addresses of group members) </br></br>
 **Telephone DIKU:** +45 93 51 59 79 </br>(Monday to Thursday 9 am - 3 pm, Fridays 9 am - 2 pm)
 
-**Twitter:** [@KU_BioML](https://twitter.com/KU_BioML)
-
 </br>
 
 {{< google-maps-location height="400" location="DIKU Universitetsparken 1 Copenhagen" >}}

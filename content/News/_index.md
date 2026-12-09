@@ -7,5 +7,3 @@ cascade:
     render: never
     list: never
 ---
-
-[Follow us on Twitter](https://twitter.com/KU_BioML) to get our latest news!
